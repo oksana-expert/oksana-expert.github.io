@@ -1,0 +1,83 @@
+{
+ "agent": {
+  "site_name": "Оксана · Експерт нерухомості",
+  "site_tagline": "Продаж та оренда нерухомості · Дніпро",
+  "name": "Оксана",
+  "title": "Експерт з нерухомості",
+  "agency": "",
+  "city": "Дніпро",
+  "avatar": "avatar.jpg",
+  "years": "20+",
+  "deals": "400+",
+  "phones": [
+   "+380972658786",
+   "+380668270495"
+  ],
+  "telegram": "+380972658786",
+  "viber": "+380972658786",
+  "whatsapp": "380972658786",
+  "facebook": "",
+  "tiktok": "https://www.tiktok.com/@oxanalitvinchuk",
+  "specialization": [
+   "Квартири",
+   "Будинки",
+   "Продаж",
+   "Оренда"
+  ],
+  "services": [
+   "Здача в оренду",
+   "Продаж нерухомості",
+   "Допомога в терміновому продажі або підборі об’єкта",
+   "Післяугодний супровід клієнта",
+   "Супровід при купівлі новобудови",
+   "Управління майном",
+   "Експерт з земельних ділянок",
+   "Консультації щодо комерційної нерухомості",
+   "Консультація з інвестицій",
+   "Переговори з продавцем",
+   "Оцінка ринкової вартості",
+   "Допомога з іпотекою",
+   "Перевірка документів",
+   "Юридичний супровід угоди",
+   "Експертний підбір за програмою Є-Оселя",
+   "Підбір нерухомості під бюджет"
+  ]
+ },
+ "max_new_per_run": 25,
+ "pages": 1,
+ "min_building_floors": 9,
+ "recheck_per_run": 8,
+ "telegram_rent": false,
+ "searches": [
+  {
+   "category": "Продаж",
+   "url": "https://www.olx.ua/uk/nedvizhimost/kvartiry/prodazha-kvartir/dnepr/?search%5Bdistrict_id%5D=123&search%5Border%5D=created_at:desc&currency=USD",
+   "district": "Новокодацький"
+  },
+  {
+   "category": "Продаж",
+   "url": "https://ua.m2bomber.com/flat-sell/novokodackii-raion-5-1017310",
+   "district": "Новокодацький"
+  },
+  {
+   "category": "Оренда",
+   "url": "https://www.olx.ua/uk/nedvizhimost/kvartiry/dolgosrochnaya-arenda-kvartir/dnepr/?search%5Bdistrict_id%5D=123&search%5Border%5D=created_at:desc",
+   "district": "Новокодацький"
+  },
+  {
+   "category": "Оренда",
+   "url": "https://ua.m2bomber.com/flat-rent/novokodackii-raion-5-1017310",
+   "district": "Новокодацький"
+  },
+  {
+   "category": "Продаж",
+   "telegram": false,
+   "url": "https://www.olx.ua/uk/nedvizhimost/kvartiry/prodazha-kvartir/dnepr/?search%5Border%5D=created_at:desc&currency=USD"
+  },
+  {
+   "category": "Оренда",
+   "telegram": false,
+   "url": "https://www.olx.ua/uk/nedvizhimost/kvartiry/dolgosrochnaya-arenda-kvartir/dnepr/?search%5Border%5D=created_at:desc"
+  }
+ ]
+}

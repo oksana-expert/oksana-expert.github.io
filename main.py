@@ -396,6 +396,8 @@ def parse_listing(src_code, url, page):
                 (loc.get("cityName") or ""), (loc.get("districtName") or "")] if x)
             d["seller_name"] = ((ad.get("user") or {}).get("name") or "")
             d["created"] = ad.get("createdTime") or ad.get("created_time") or ""
+            # «Обновить» на OLX меняет только lastRefreshTime, дата создания остаётся старой
+            d["refreshed"] = ad.get("lastRefreshTime") or ad.get("last_refresh_time") or ""
             for src in (ad, ad.get("user") or {}):
                 if isinstance(src.get("isBusiness"), bool):
                     d["is_business"] = src["isBusiness"]
@@ -706,6 +708,26 @@ def published_line(created):
         return f"{fresh}⏱ Опубликовано: {local.strftime('%d.%m %H:%M')} ({ago})"
     except Exception:  # noqa
         return ""
+
+
+def age_minutes(created):
+    """Сколько минут назад создано объявление; None — если дата неизвестна."""
+    if not created:
+        return None
+    try:
+        t = datetime.datetime.fromisoformat(str(created).replace("Z", "+00:00"))
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=datetime.timezone.utc)
+        return int((datetime.datetime.now(datetime.timezone.utc) - t).total_seconds() // 60)
+    except Exception:  # noqa
+        return None
+
+
+def too_old_for_tg(cfg, o):
+    """Старое объявление, которое просто «обновили» на OLX, в канал не шлём (на сайте и в Базе оно будет)."""
+    max_h = cfg.get("telegram_max_age_hours", 24)
+    age = age_minutes(o.get("created"))
+    return bool(max_h) and age is not None and age > max_h * 60
 
 
 def ago_ua(created):
@@ -1781,7 +1803,11 @@ def main():
                 sigs[sig] = num
             card = f"{base}/o/{num}.html"
             log(f"  + #к{num} {d['title'][:70]} | {d['price']} {d['currency']} | тел: {d['seller_phone'] or '—'}")
-            if telegram_on and tg_allowed(cfg, o):
+            if telegram_on and tg_allowed(cfg, o) and too_old_for_tg(cfg, o):
+                age = age_minutes(o.get("created")) or 0
+                log(f"    в канал не шлю: создано {age // 1440} дн {age % 1440 // 60} ч назад, "
+                    f"обновлено {d.get('refreshed') or '?'} — это старое поднятое объявление")
+            elif telegram_on and tg_allowed(cfg, o):
                 o["tg"] = True
                 mid = post_to_channel(cfg, o, d["seller_phone"], card, dup)
                 if mid:

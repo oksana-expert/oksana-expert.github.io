@@ -1,0 +1,122 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Підбірка · Оксана · Експерт нерухомості</title><meta property="og:title" content="Підбірка · Оксана · Експерт нерухомості">
+<meta property="og:description" content="Квартири, підібрані для вас"><meta property="og:image" content="avatar.jpg">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#0f1b2d;--mute:#667085;--line:#e4e8f0;--acc:#2563eb;--acc2:#e8efff;--ok:#16a34a;--gold:#f5a524}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--acc);text-decoration:none}img{display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.brand span{display:flex;flex-direction:column;line-height:1.15}.brand small{font-weight:500;font-size:12px;color:var(--mute)}
+.sitename{font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;margin-bottom:18px}
+.nav{display:flex;gap:18px;margin-left:auto}.nav a{color:var(--ink);font-weight:500}.nav a:hover{color:var(--acc)}
+.top .call{display:flex;align-items:center;gap:6px;font-weight:700;white-space:nowrap}
+@media(max-width:720px){.nav{display:none}.top .call{margin-left:auto}.brand small{display:none}.brand span{font-size:14px;white-space:normal;max-width:170px}}
+.hero{background:linear-gradient(135deg,#0f1b2d 0%,#1e3a8a 100%);color:#fff;padding:46px 0 90px}
+.prof{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.ava{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(0,0,0,.25);background:#cbd5e1}
+.prof h1{margin:0;font-size:32px;line-height:1.2}.role{opacity:.9;font-size:17px;margin:4px 0 10px}
+.badge-on{display:inline-flex;align-items:center;gap:6px;background:rgba(22,163,74,.18);color:#86efac;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600}
+.badge-on:before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;opacity:.9;font-size:15px}.meta span{display:flex;align-items:center;gap:6px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-58px;position:relative}
+.stat{background:var(--card);border-radius:18px;padding:20px;text-align:center;box-shadow:0 8px 30px rgba(15,27,45,.08)}
+.stat b{display:block;font-size:30px;color:var(--acc);line-height:1.1}.stat span{color:var(--mute);font-size:14px}
+section{padding:34px 0 6px}h2{font-size:24px;margin:0 0 16px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+h2 a{font-size:15px;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:10px}.tag{background:var(--acc2);color:var(--acc);font-weight:600;padding:8px 16px;border-radius:99px}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;gap:10px;align-items:flex-start}
+.svc svg{color:var(--ok);flex:0 0 auto;margin-top:3px}
+.msg{display:flex;flex-wrap:wrap;gap:10px}
+.mbtn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:14px;font-weight:700;color:#fff}
+.mbtn.call{background:var(--ok)}.mbtn.tg{background:#229ed9}.mbtn.vb{background:#7360f2}.mbtn.wa{background:#25d366}.mbtn.fb{background:#1877f2}.mbtn.tt{background:#111}
+.fbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 18px;display:flex;flex-direction:column;gap:12px}
+.rooms{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.rooms b{margin-right:4px}
+.rooms button{min-width:48px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.rooms button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.frow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.frow label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute);flex:1 1 180px}
+.frow label span{display:flex;gap:6px}
+.fbox input,.fbox select{padding:10px 11px;border-radius:10px;border:1px solid var(--line);font-size:15px;background:#fff;min-width:0;width:100%;color:var(--ink)}
+.frow label.ck{flex:0 0 auto;flex-direction:row;align-items:center;gap:6px;font-size:15px;color:var(--ink);padding:10px 0}
+.frow label.ck input{width:18px;height:18px}
+.qq{flex:2 1 220px;width:auto!important}.frow select#so{flex:1 1 170px;width:auto}
+.rs{padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.item{background:var(--card);border-radius:18px;overflow:hidden;color:inherit;border:1px solid var(--line);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
+.item:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,27,45,.1)}
+.ph{position:relative;aspect-ratio:4/3;background:#dfe5ee}.ph img{width:100%;height:100%;object-fit:cover}
+.deal{position:absolute;left:12px;top:12px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:8px}
+.no{position:absolute;right:12px;top:12px;background:rgba(15,27,45,.75);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:8px}
+.ib{padding:14px 16px 16px}.price{font-size:22px;font-weight:800}.ttl{font-weight:600;margin:4px 0 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.addr{color:var(--mute);font-size:14px;display:flex;gap:4px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{background:var(--bg);border-radius:8px;padding:3px 9px;font-size:13px;color:#344054}
+.contact{background:var(--card);border-radius:22px;padding:24px;margin:34px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap;box-shadow:0 8px 30px rgba(15,27,45,.06)}
+.contact .ava{width:84px;height:84px;border-width:0}.contact h3{margin:0 0 2px}.contact p{margin:0;color:var(--mute)}
+.contact .msg{margin-left:auto}
+footer{color:var(--mute);font-size:13px;text-align:center;padding:20px 0 34px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;margin-top:20px}
+.gal img{height:420px;max-width:92%;object-fit:cover;border-radius:18px;scroll-snap-align:start;background:#dfe5ee;flex:0 0 auto}
+@media(max-width:720px){.gal img{height:270px}.prof h1{font-size:26px}.stat b{font-size:24px}}
+.obj{display:grid;grid-template-columns:1fr 340px;gap:22px;margin-top:20px;align-items:start}
+@media(max-width:860px){.obj{grid-template-columns:1fr}}
+.panel{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.side{position:sticky;top:80px}.side .price{font-size:30px}.side .msg{flex-direction:column}.side .mbtn{justify-content:center}
+.params{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.pr{background:var(--bg);border-radius:12px;padding:10px 12px}.pr span{display:block;color:var(--mute);font-size:13px}.pr b{font-size:15px}
+.desc{white-space:pre-line}.note{color:var(--mute);font-size:14px}
+.big-no{display:inline-block;background:var(--acc2);color:var(--acc);font-weight:800;border-radius:10px;padding:4px 12px}
+
+.ini{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:40px;color:#1e3a8a;background:#dbeafe}
+.brand .ini{font-size:15px;width:38px;height:38px;border-radius:50%}
+.contact .ini{font-size:28px}
+.tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px;margin:0 0 14px}
+.tabs button{padding:10px 20px;border-radius:10px;border:0;background:transparent;font-size:15px;font-weight:700;cursor:pointer;color:var(--mute)}
+.tabs button.on{background:var(--acc);color:#fff}
+.deal.rent{background:#7c3aed}
+.sold{background:#fef3c7;border:1px solid #fcd34d;color:#92400e;border-radius:14px;padding:14px 16px;margin-top:18px;font-weight:600}
+.pick-head{background:linear-gradient(135deg,#0f1b2d 0%,#1e3a8a 100%);color:#fff;padding:34px 0 30px}
+.pick-head h1{margin:0 0 6px;font-size:30px}.pick-head p{margin:0;opacity:.85}
+</style></head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img class="" src="avatar.jpg" alt="" referrerpolicy="no-referrer"><span>Оксана · Експерт нерухомості<small>Продаж та оренда нерухомості · Дніпро</small></span></a>
+<nav class="nav"><a href="index.html#about">Про мене</a><a href="index.html#objects">Об'єкти</a><a href="index.html#contact">Контакти</a></nav>
+<a class="call" href="tel:+380972658786"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> +38 (097) 265-87-86</a>
+</div></header>
+<div class="pick-head"><div class="wrap"><h1 id="ttl">Підбірка квартир</h1><p id="sub"></p></div></div>
+<div class="wrap" style="padding-top:22px">
+<p class="note">Щоб домовитися про перегляд, назвіть номер об'єкта.</p>
+<div class="grid" id="g"></div>
+<p class="note" id="miss" style="display:none">Частину об'єктів з підбірки вже продано або здано.</p>
+<div id="contact"><div class="contact">
+<img class="ava" src="avatar.jpg" alt="" referrerpolicy="no-referrer">
+<div><h3>Оксана</h3><p>Експерт з нерухомості</p><p><a href="tel:+380972658786">+38 (097) 265-87-86</a> · <a href="tel:+380668270495">+38 (066) 827-04-95</a></p></div>
+<div class="msg"><a class="mbtn call" href="tel:+380972658786"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> Зателефонувати</a><a class="mbtn tg" href="https://t.me/+380972658786?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%21"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 4.6 18.3 19.3c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.5 13.3 2 11.9c-1-.3-1-1 .2-1.5l17.9-6.9c.8-.3 1.6.2 1.3 1.1z"/></svg> Telegram</a><a class="mbtn vb" href="viber://chat?number=%2B380972658786"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 3 4.6 3 10.2c0 3 1 5.1 2.7 6.4V21l3.4-2.6c.9.2 1.9.3 2.9.3 5.5 0 9-2.6 9-8.5S17.5 2 12 2zm4.2 12.4c-.3.6-1.3 1.2-1.9 1.2-.5 0-1 .1-3.3-.9-2.8-1.2-4.5-4.1-4.6-4.3-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg> Viber</a><a class="mbtn wa" href="https://wa.me/380972658786?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%21"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.1 13.9c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1l-1.5-.5c-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg> WhatsApp</a></div>
+</div></div>
+<p style="text-align:center"><a href="index.html#objects">Усі об'єкти →</a></p>
+</div>
+<script>const D=[{"n": 25, "t": "Продам стильную 3к студию на ул. Гидропарковая. Парус 2!", "a": "Дніпро, Новокодацький", "p": 79000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/bxg6v3bqmp6a3-UA/image;s=749x1000", "r": "3", "c": ["3 кімн.", "64 м²", "поверх 8/9", "Євроремонт"], "f": 9, "s": 64.0, "l": 8, "ds": "Новокодацький"}, {"n": 24, "t": "Продам реальну 3 кімн. кв - 4 поверх, ж/м Покровський / поряд Парус, Набережна, Червоний К", "a": "Дніпро, Новокодацький", "p": 46000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/49xddbm61nh93-UA/image;s=1020x768", "r": "3", "c": ["3 кімн.", "63.60 м²", "поверх 4/9", "Житловий стан"], "f": 9, "s": 63.6, "l": 4, "ds": "Новокодацький"}, {"n": 23, "t": "Продам 3 ком квартиру на Покровский", "a": "Дніпро, Новокодацький", "p": 42500.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/v0mks7e6h61r2-UA/image;s=750x1000", "r": "3", "c": ["3 кімн.", "57 м²", "поверх 2/9", "Житловий стан"], "f": 9, "s": 57.0, "l": 2, "ds": "Новокодацький"}, {"n": 22, "t": "3- к / Продаж / Готівка / Сертифікат/", "a": "Дніпро, Новокодацький", "p": 42000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/ormzg4g8n5071-UA/image;s=2992x3583", "r": "3", "c": ["3 кімн.", "56.60 м²", "поверх 2/10", "Житловий стан"], "f": 10, "s": 56.6, "l": 2, "ds": "Новокодацький"}, {"n": 21, "t": "Власник! 3к квартира 92.6 м² з ремонтом, Сертифікат,Держпрограмми,Новобудова,єВідновлення", "a": "Дніпро, Новокодацький", "p": 88000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/lxzt8y45hmma3-UA/image;s=750x1000", "r": "3", "c": ["3 кімн.", "92.60 м²", "поверх 3/10", "Євроремонт"], "f": 10, "s": 92.6, "l": 3, "ds": "Новокодацький"}, {"n": 20, "t": "РЕАЛЬНА 3к квартира ж/м Червоний камінь НОВОБУДОВА", "a": "Дніпро, Новокодацький", "p": 88000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/ts6i2sqmh5sj-UA/image;s=768x1020", "r": "3", "c": ["3 кімн.", "92.60 м²", "поверх 3/10", "Євроремонт"], "f": 10, "s": 92.6, "l": 3, "ds": "Новокодацький"}, {"n": 19, "t": "Продам,3 х кв-ру на ж/м Парус 6/9 ПРЕ", "a": "Дніпро, Новокодацький", "p": 45000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/9eja6r38fwzs-UA/image;s=1200x1600", "r": "3", "c": ["3 кімн.", "63 м²", "поверх 6/9", "Косметичний ремонт"], "f": 9, "s": 63.0, "l": 6, "ds": "Новокодацький"}, {"n": 18, "t": "Продаж 1 к.кв Орлівська (Петровського)", "a": "Дніпро, Новокодацький", "p": 22500.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/6epkoqf6j6by1-UA/image;s=750x1000", "r": "1", "c": ["1 кімн.", "34 м²", "поверх 5/9"], "f": 9, "s": 34.0, "l": 5, "ds": "Новокодацький"}, {"n": 17, "t": "Продам 4-к кв 80м2 Дорогой ремонт кирпич спецпроект Ж/м Красный Камень р-н Набережная/ул К", "a": "Дніпро, Новокодацький", "p": 72000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/lq6246b45u1f3-UA/image;s=1000x750", "r": "3", "c": ["3 кімн.", "80 м²", "поверх 8/14", "Авторський проект"], "f": 14, "s": 80.0, "l": 8, "ds": "Новокодацький"}, {"n": 16, "t": "Продам 1к Красный Камень Коммунар жилое", "a": "Дніпро, Новокодацький", "p": 28000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/pjqlx9xnqrdx2-UA/image;s=995x1280", "r": "1", "c": ["1 кімн.", "40 м²", "поверх 8/12"], "f": 12, "s": 40.0, "l": 8, "ds": "Новокодацький"}, {"n": 15, "t": "Продам 2к Красный Камень Коммунар под ремонт", "a": "Дніпро, Новокодацький", "p": 33000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/hjo95mbuezx81-UA/image;s=616x800", "r": "2", "c": ["2 кімн.", "47 м²", "поверх 6/9"], "f": 9, "s": 47.0, "l": 6, "ds": "Новокодацький"}, {"n": 14, "t": "‼️Краща 3-кімнатна квартира ж.м.Покровський", "a": "Дніпро, Новокодацький", "p": 64000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/bvxvlg34p1v71-UA/image;s=1000x563", "r": "3", "c": ["3 кімн.", "58 м²", "поверх 1/10", "Євроремонт"], "f": 10, "s": 58.0, "l": 1, "ds": "Новокодацький"}, {"n": 13, "t": "Продам 3к Красный Камень Коммунар ремонт", "a": "Дніпро, Новокодацький", "p": 70000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/z5ccvrmlid5-UA/image;s=960x1280", "r": "3", "c": ["3 кімн.", "70 м²", "поверх 8/15"], "f": 15, "s": 70.0, "l": 8, "ds": "Новокодацький"}, {"n": 12, "t": "В продаже квартира ЖМ Червоний камінь (Красный камень )", "a": "Дніпро, Новокодацький", "p": 65000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/zt0btdbq1jac-UA/image;s=750x1000", "r": "3", "c": ["3 кімн.", "63 м²", "поверх 7/10", "Євроремонт"], "f": 10, "s": 63.0, "l": 7, "ds": "Новокодацький"}, {"n": 11, "t": "Продам 3к квартиру на ж/м Покровський (другий поверх)", "a": "Дніпро, Новокодацький", "p": 42000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/qvot11dfmpq93-UA/image;s=1200x1600", "r": "3", "c": ["3 кімн.", "56.60 м²", "поверх 2/9"], "f": 9, "s": 56.6, "l": 2, "ds": "Новокодацький"}, {"n": 10, "t": "Продам 2к квартиру ж/м Покровский (Комунар)", "a": "Дніпро, Новокодацький", "p": 39000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/h9lv4lvvas7l1-UA/image;s=880x1158", "r": "2", "c": ["2 кімн.", "51.90 м²", "поверх 4/9", "Косметичний ремонт"], "f": 9, "s": 51.9, "l": 4, "ds": "Новокодацький"}, {"n": 9, "t": "Продам 3-К студію Парус-2 Гідропаркова", "a": "Дніпро, Новокодацький", "p": 79000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/yee8r7m3rsy61-UA/image;s=768x1024", "r": "3", "c": ["3 кімн.", "64 м²", "поверх 8/9", "Євроремонт"], "f": 9, "s": 64.0, "l": 8, "ds": "Новокодацький"}, {"n": 8, "t": "Продам 3-комнатную квартиру, Червоний камінь", "a": "Дніпро, Новокодацький", "p": 64000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/ilz7t17wp6gu-UA/image;s=750x1000", "r": "3", "c": ["3 кімн.", "58 м²", "поверх 1/10", "Євроремонт"], "f": 10, "s": 58.0, "l": 1, "ds": "Новокодацький"}, {"n": 7, "t": "Продам 3-комнатную квартиру, Парус", "a": "Дніпро, Новокодацький", "p": 79000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/t9uguqfjai6i3-UA/image;s=768x1024", "r": "3", "c": ["3 кімн.", "64 м²", "поверх 8/9", "Авторський проект"], "f": 9, "s": 64.0, "l": 8, "ds": "Новокодацький"}, {"n": 6, "t": "Продаж 3 квартири з ремонтом в Новокодацькому р-ні (вул. Чорноліська )", "a": "Дніпро, Новокодацький", "p": 53000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/cn3o9rhw3ngg-UA/image;s=1206x905", "r": "3", "c": ["3 кімн.", "86.70 м²", "поверх 10/14", "Авторський проект"], "f": 14, "s": 86.7, "l": 10, "ds": "Новокодацький"}, {"n": 5, "t": "Продам СВОЮ 3 -кімнатну квартиру", "a": "Дніпро, Новокодацький", "p": 55000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/xwr8gj2gm9di-UA/image;s=451x373", "r": "3", "c": ["3 кімн.", "67 м²", "поверх 2/9", "Житловий стан"], "f": 9, "s": 67.0, "l": 2, "ds": "Новокодацький"}, {"n": 4, "t": "продаж 3-к квартири з АВТОНОМНИМ ГО, Парус", "a": "Дніпро, Новокодацький", "p": 59500.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/8t2jswmxbmj41-UA/image;s=750x1000", "r": "3", "c": ["3 кімн.", "65.10 м²", "поверх 5/9", "Косметичний ремонт"], "f": 9, "s": 65.1, "l": 5, "ds": "Новокодацький"}, {"n": 3, "t": "продам 3 кімнатну квартиру в Дніпрі пр. Івана Мазепи", "a": "Дніпро, Новокодацький", "p": 35000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/y5g5mri8zice-UA/image;s=1200x1600", "r": "3", "c": ["3 кімн.", "70 м²", "поверх 2/9", "Косметичний ремонт"], "f": 9, "s": 70.0, "l": 2, "ds": "Новокодацький"}, {"n": 2, "t": "Продаж 3-х кімнатної ремонт 2026 року ж/м Червоний камінь!", "a": "Дніпро, Новокодацький", "p": 82000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/tiqeu8ytyyyy1-UA/image;s=1672x941", "r": "3", "c": ["3 кімн.", "62 м²", "поверх 11/16", "Авторський проект"], "f": 16, "s": 62.0, "l": 11, "ds": "Новокодацький"}, {"n": 1, "t": "Продам 2 к квартиру желмасів Покровский Парус Красний камінь", "a": "Дніпро, Новокодацький", "p": 47000.0, "u": "$", "dl": "s", "i": "https://ireland.apollo.olxcdn.com:443/v1/files/jo5a4fbsnuwv3-UA/image;s=1280x960", "r": "2", "c": ["2 кімн.", "47.50 м²", "поверх 3/9", "Косметичний ремонт"], "f": 9, "s": 47.5, "l": 3, "ds": "Новокодацький"}];
+const fmt=v=>Number(v).toLocaleString('uk-UA');
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function card(o,base){base=base||'';const pr=o.p?(fmt(o.p)+(o.u==='грн'?' грн/міс':' $')):'Ціна за запитом';
+const pm=o.p&&o.s&&o.u==='$'?`<div class="note">${fmt(Math.round(o.p/o.s))} $/м²</div>`:'';
+return `<a class="item" href="${base}o/${o.n}.html"><div class="ph">${o.i?`<img src="${esc(o.i)}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.style.visibility='hidden'">`:''}<span class="deal ${o.dl==='r'?'rent':''}">${o.dl==='r'?'Оренда':'Продаж'}</span><span class="no">№${o.n}</span></div><div class="ib"><div class="price">${pr}</div>${pm}<div class="ttl">${esc(o.t)}</div><div class="addr">${esc(o.a)}</div><div class="chips">${o.c.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div></a>`}
+ 
+const p=new URLSearchParams(location.hash.slice(1));
+const ids=(p.get('ids')||'').split(',').map(x=>+x).filter(Boolean);const who=(p.get('n')||'').trim();
+document.getElementById('ttl').textContent=who?(who+', підбірка квартир для вас'):'Підбірка квартир для вас';
+const L=ids.map(n=>D.find(o=>o.n===n)).filter(Boolean);
+const w=n=>(n%10===1&&n%100!==11)?"об'єкт":(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?"об'єкти":"об'єктів";
+document.getElementById('sub').textContent=L.length?('Обрано '+L.length+' '+w(L.length)):'';
+document.getElementById('g').innerHTML=L.map(o=>card(o)).join('')||'<p class="note">Ці об\'єкти вже продані або здані. Зателефонуйте — підберу нові варіанти.</p>';
+if(L.length&&L.length<ids.length)document.getElementById('miss').style.display='block';
+</script>
+<footer>© 2026 Оксана · Експерт нерухомості · Оксана · Продаж та оренда нерухомості · Дніпро</footer>
+</body></html>
